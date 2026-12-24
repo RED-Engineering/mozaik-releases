@@ -2,9 +2,13 @@
 
 Mozaik brings job planning, drawings, nesting and part preparation together in one desktop application for 64-bit Windows.
 
-## [Download Mozaik Setup for Windows](https://github.com/RED-Engineering/mozaik-releases/releases/download/v1.0.2/Mozaik-Setup.exe)
+## [Download Mozaik Setup for Windows](https://github.com/RED-Engineering/mozaik-releases/releases/download/v1.0.4/Mozaik-Setup.exe)
 
-**Windows preview 1.0.2** · Create an online account or sign in after installation. No payment information is required. Registration starts an eligible trial. Downloading alone does not start it.
+In **Settings → Machines**, choose the cutting process, stock sizes, measured kerf and output for each machine. Import compatible .mzk posts or choose a DXF folder. Controller compensation is the default. The supplied plasma TAP writer requires explicit CAM compensation.
+
+Open **Settings → Profile** for your picture, name and password. Company owners can manage access and send invitations under **Settings → Permissions**. Personal accounts can skip company setup. Eligible accounts sign in automatically after registration. The account menu shows remaining trial days. Optional activity sharing is off by default.
+
+**Windows preview 1.0.4** · Create an online account or sign in after installation. No payment information is required. Registration starts an eligible trial. Downloading alone does not start it.
 
 ## Installation
 
