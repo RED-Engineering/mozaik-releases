@@ -2,9 +2,9 @@
 
 Mozaik brings job planning, drawings, nesting and part preparation together in one desktop application for 64-bit Windows.
 
-## [Download Mozaik Setup for Windows](https://github.com/RED-Engineering/mozaik-releases/releases/download/v1.0.0/Mozaik-Setup.exe)
+## [Download Mozaik Setup for Windows](https://github.com/RED-Engineering/mozaik-releases/releases/download/v1.0.1/Mozaik-Setup.exe)
 
-**Installation preview** · The installer is available. The account service is awaiting activation. Registration, sign-in and the engineering tools remain locked until that service is online. No payment information is required and installing does not start a trial.
+**Windows preview 1.0.1** · Create an online account or sign in after installation. No payment information is required. Registration starts an eligible trial. Downloading alone does not start it.
 
 ## Installation
 
@@ -12,9 +12,9 @@ Use the Windows installer on the [Releases page](https://github.com/RED-Engineer
 
 ## Accounts and teams
 
-After the account service launches, create an account with an email address and a unique password. Each public IP address qualifies for one 60-day trial. A shared connection counts as one address. Eligible team members can join with an invitation code from the owner. Joining a team uses its existing expiry date.
+Use an email address and a unique password of at least 12 characters. This preview does not send verification or password reset emails. Keep your password safe. Each public IP address qualifies for one 60-day trial. A shared connection counts as one address. Eligible team members can join with an invitation code from the owner. Joining a team uses its existing expiry date.
 
-Owners can press Alt, open File and choose Manage team to invite or remove members. Use the invitee's email address and share the invitation code privately. Do not post passwords or codes in this repository. An invitation expires after seven days.
+Choose Personal to start independently, Company owner to create a company, or Team member to use an invitation issued for your email. Personal accounts can create a company in Profile. Only its owner can invite or remove members. Invite a friend copies the public download page and never grants membership. Use the invitee's email address and share the invitation code privately. Do not post passwords or codes in this repository. An invitation expires after seven days.
 
 Projects and drawings stay on the workstation. Team membership manages access and does not synchronize project files across PCs.
 
