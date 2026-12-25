@@ -1,6 +1,14 @@
 name: Windows pilot acceptance
 on:
   workflow_dispatch:
+    inputs:
+      windows:
+        description: Clean Windows runner
+        type: choice
+        options:
+          - windows-2022
+          - windows-2025
+        default: windows-2022
 permissions: {}
 concurrency:
   group: pilot-acceptance
@@ -8,7 +16,7 @@ concurrency:
 jobs:
   pilot:
     if: github.repository == 'RED-Engineering/mozaik-releases' && github.ref == 'refs/heads/main'
-    runs-on: windows-2025
+    runs-on: ${{ inputs.windows == 'windows-2025' && 'windows-2025' || 'windows-2022' }}
     timeout-minutes: 12
     steps:
       - name: Download and verify the pilot and isolated test kit
@@ -20,7 +28,7 @@ jobs:
           $ProgressPreference='SilentlyContinue'
           $ticket=$env:TICKET | ConvertFrom-Json
           $env:TICKET=$null
-          $pin='03e413292379040e9c320f98415a9aab7e790758e4dfe1267ffb8b139e527c45'
+          $pin='14d43bfed8d151dd518b2ffb9a21f651c55c8b00d81c298617985e8ac5a5c34e'
           [void](New-Item -ItemType Directory -Path packages)
           foreach($name in @('checksums.json','validation.zip','acceptance.zip')){
             try {
@@ -64,6 +72,6 @@ jobs:
             if($line -match '^Verified member mail'){Write-Host 'PASS isolated connector access and expanded catalog'}
             if($line -match 'usable: 1147, failed: 0'){Write-Host 'PASS all 1147 selectable profiles'}
             if($line -match '(TimeoutError|AssertionError|ERR_MODULE_NOT_FOUND|ERR_INVALID_ARG_VALUE|ENOENT|EADDRINUSE|ECONNREFUSED|ETIMEDOUT)'){Write-Host "Diagnostic $($Matches[1])"}
-            if($line -match '(full-preview|integration|test-cycle|validate)\.(mjs|ps1):(\d+)'){Write-Host "Check $($Matches[1]) line $($Matches[3])"}
+            if($line -match '(full-preview|integration|test-cycle|check-native|validate)\.(mjs|ps1):(\d+)'){Write-Host "Check $($Matches[1]) line $($Matches[3])"}
           }
           if(!$ok){throw 'Acceptance test failed'}
